@@ -3,7 +3,7 @@
 	width="830" height="525" xLocation="845" yLocation="30" visible="false">
 	<TileSet color="Yellow">
 		<Tile number="1" quantity="1" >
-			<Upgrade toNumber="88" rotations="0" />
+			<Upgrade toNumber="88" rotations="1" />
 		</Tile>
 		<Tile number="2" quantity="1" >
 			<Upgrade toNumber="87" rotations="0" />
@@ -234,11 +234,13 @@
 			<Upgrade toNumber="146" rotations="0,1,2,4,5">
 			</Upgrade>
 		</Tile>
-		<Tile number="88" quantity="2">
-			<Upgrade toNumber="884" rotations="0,1,2,4,5">
+		<Tile number="87" quantity="2">
+			<Upgrade toNumber="146" rotations="0,1,2,4,5">
 				<RevenueCenter from="50" to="50" />
 			</Upgrade>
-			<Upgrade toNumber="997" rotations="0,1,2,4,5">
+		</Tile>
+		<Tile number="88" quantity="2">
+			<Upgrade toNumber="63" rotations="0,1,2,4,5">
 				<RevenueCenter from="50" to="50" />
 			</Upgrade>
 		</Tile>
