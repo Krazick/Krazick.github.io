@@ -9,7 +9,7 @@
 			</Upgrade>
 		</Tile>
 		<Tile number="2" quantity="1" >
-			<Upgrade toNumber="87" rotations="0"  >
+			<Upgrade toNumber="87" rotations="3"  >
 				<RevenueCenter from="6" to="50" />
 				<RevenueCenter from="14" to="50" />
 			</Upgrade>
@@ -26,21 +26,22 @@
 			</Upgrade>
 		</Tile>
 		<Tile number="4" quantity="2" >
-			<Upgrade toNumber="141" rotations="0" />
-			<Upgrade toNumber="142" rotations="3" />
-			<Upgrade toNumber="87" rotations="0" />
-			<Upgrade toNumber="88" rotations="1" />
-			<Upgrade toNumber="204" rotations="0" />
+			<!-- Tile 87, 88, and 204 not shown on Mayfair Rules Page 48  -->
+			<Upgrade toNumber="87" rotations="0,3" />
+			<Upgrade toNumber="88" rotations="0,1" />
+			<Upgrade toNumber="141" rotations="0,3" />
+			<Upgrade toNumber="142" rotations="0,3" />
+			<Upgrade toNumber="204" rotations="0,3" />
 		</Tile>
 		<Tile number="5" quantity="2" >
-			<Upgrade toNumber="14" rotations="0" />
-			<Upgrade toNumber="15" rotations="0" />
-			<Upgrade toNumber="619" rotations="0" />
+			<Upgrade toNumber="14" rotations="2,5" />
+			<Upgrade toNumber="15" rotations="3,4,5" />
+			<Upgrade toNumber="619" rotations="2,3" />
 		</Tile>
 		<Tile number="6" quantity="2" >
-			<Upgrade toNumber="14" rotations="0" />
-			<Upgrade toNumber="15" rotations="0" />
-			<Upgrade toNumber="619" rotations="0" />
+			<Upgrade toNumber="14" rotations="0,3" />
+			<Upgrade toNumber="15" rotations="3,4" />
+			<Upgrade toNumber="619" rotations="0,4" />
 		</Tile>
 		<Tile number="7" quantity="7">
 			<Upgrade toNumber="18" rotations="4" />
