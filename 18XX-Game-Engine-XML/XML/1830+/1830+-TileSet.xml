@@ -2,8 +2,12 @@
 <TileManifest game="1830+" variant="Normal" direction="EW"
 	width="830" height="525" xLocation="845" yLocation="30" visible="false">
 	<TileSet color="Yellow">
-		<Tile number="1" quantity="1" />
-		<Tile number="2" quantity="1" />
+		<Tile number="1" quantity="1" >
+			<Upgrade toNumber="88" rotations="0" />
+		</Tile>
+		<Tile number="2" quantity="1" >
+			<Upgrade toNumber="87" rotations="0" />
+		</Tile>
 		<Tile number="3" quantity="2" >
 			<Upgrade toNumber="141" rotations="0">
 				<RevenueCenter from="50" to="50" />
@@ -19,8 +23,16 @@
 			<Upgrade toNumber="141" rotations="0" />
 			<Upgrade toNumber="142" rotations="0" />
 		</Tile>
-		<Tile number="5" quantity="2" />
-		<Tile number="6" quantity="2" />
+		<Tile number="5" quantity="2" >
+			<Upgrade toNumber="14" rotations="0" />
+			<Upgrade toNumber="15" rotations="0" />
+			<Upgrade toNumber="619" rotations="0" />
+		</Tile>
+		<Tile number="6" quantity="2" >
+			<Upgrade toNumber="14" rotations="0" />
+			<Upgrade toNumber="15" rotations="0" />
+			<Upgrade toNumber="619" rotations="0" />
+		</Tile>
 		<Tile number="7" quantity="7">
 			<Upgrade toNumber="18" rotations="4" />
 			<Upgrade toNumber="26" rotations="0" />
