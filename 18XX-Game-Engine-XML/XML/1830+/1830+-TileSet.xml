@@ -222,6 +222,16 @@
 				<RevenueCenter from="16" to="8" rotation="1" />
 			</Upgrade>
 		</Tile>
+		<Tile number="87" quantity="2">
+			<Upgrade toNumber="146" rotations="0,1,2,4,5">
+				<RevenueCenter from="50" to="50" />
+			</Upgrade>
+		</Tile>
+		<Tile number="88" quantity="2">
+			<Upgrade toNumber="63" rotations="0,1,2,4,5">
+				<RevenueCenter from="50" to="50" />
+			</Upgrade>
+		</Tile>
 		<Tile number="141" quantity="1">
 			<Upgrade toNumber="145" rotations="0,1,2,4,5">
 			</Upgrade>
@@ -252,16 +262,6 @@
 			<Upgrade toNumber="147" rotations="0,1,2,4,5">
 			</Upgrade>
 			<Upgrade toNumber="146" rotations="0,1,2,4,5">
-			</Upgrade>
-		</Tile>
-		<Tile number="87" quantity="2">
-			<Upgrade toNumber="146" rotations="0,1,2,4,5">
-				<RevenueCenter from="50" to="50" />
-			</Upgrade>
-		</Tile>
-		<Tile number="88" quantity="2">
-			<Upgrade toNumber="63" rotations="0,1,2,4,5">
-				<RevenueCenter from="50" to="50" />
 			</Upgrade>
 		</Tile>
 		<Tile number="204" quantity="2">
