@@ -84,7 +84,7 @@
 		<Track enter="3" exit="4" gauge="NORMAL" />
 		<Track enter="3" exit="5" gauge="NORMAL" />
 	</Tile>
-	<Tile number="53" type="Green">
+	<Tile number="53" mayfairID="bb1" type="Green">
 		<TileName location="12" name="B" />
 		<Track enter="1" exit="50" gauge="NORMAL" />
 		<Track enter="3" exit="50" gauge="NORMAL" />
@@ -93,7 +93,7 @@
 			<Revenue location="13" phase="0" value="50" />
 		</RevenueCenter>
 	</Tile>
-	<Tile number="54" type="Green">
+	<Tile number="54" mayfairID="ny1" type="Green">
 		<TileName location="16" name="NY" />
 		<Track enter="2" exit="14" gauge="NORMAL" />
 		<Track enter="1" exit="14" gauge="NORMAL" />
@@ -106,7 +106,7 @@
 			<Revenue location="17" phase="0" value="60" />
 		</RevenueCenter>
 	</Tile>
-	<Tile number="59" type="Green">
+	<Tile number="59" mayfairID="oo2" type="Green">
 		<TileName location="17" name="OO" />
 		<Track enter="1" exit="13" gauge="NORMAL" />
 		<Track enter="3" exit="16" gauge="NORMAL" />
@@ -598,7 +598,7 @@
 			<Revenue location="13" phase="0" value="50" />
 		</RevenueCenter>
 	</Tile>
-	<Tile number="592" type="Green">
+	<Tile number="592" mayfairID="bb2" type="Green">
 		<TileName location="12" name="B" />
 		<Track enter="1" exit="50" gauge="NORMAL" />
 		<Track enter="3" exit="50" gauge="NORMAL" />
@@ -614,6 +614,19 @@
 		<Track enter="5" exit="50" gauge="NORMAL" />
 		<RevenueCenter id="-1" location="50" name="" type="Double City">
 			<Revenue location="13" phase="0" value="30" />
+		</RevenueCenter>
+	</Tile>
+	<Tile number="626" mayfairID="oo1" type="Green">
+		<TileName location="17" name="OO" />
+		<Track enter="1" exit="13" gauge="NORMAL" />
+		<Track enter="3" exit="16" gauge="NORMAL" />
+		<Track enter="0" exit="13" gauge="NORMAL" />
+		<Track enter="4" exit="16" gauge="NORMAL" />
+		<RevenueCenter id="-1" location="13" name="" number="1" type="Single City">
+			<Revenue location="50" phase="0" value="40" />
+		</RevenueCenter>
+		<RevenueCenter id="-1" location="16" name="" number="1" type="Single City">
+			<Revenue location="50" phase="0" value="40" />
 		</RevenueCenter>
 	</Tile>
 	<Tile number="810" type="Green">

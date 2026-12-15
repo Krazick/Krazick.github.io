@@ -41,7 +41,7 @@
 		<Tile number="6" quantity="2" >
 			<Upgrade toNumber="14" rotations="0,3" />
 			<Upgrade toNumber="15" rotations="3,4" />
-			<Upgrade toNumber="619" rotations="0,4" />
+			<Upgrade toNumber="619" rotations="0,2,4" />
 		</Tile>
 		<Tile number="7" quantity="7">
 			<Upgrade toNumber="18" rotations="4" />
@@ -70,13 +70,13 @@
 			<Upgrade toNumber="27" rotations="0,3" />
 		</Tile>
 		<Tile number="55" quantity="1" >
-			<Upgrade toNumber="88" rotations="0" >
+			<Upgrade toNumber="88" rotations="0,3" >
 				<RevenueCenter from="26" to="50" />
 				<RevenueCenter from="29" to="50" />
 			</Upgrade>
 		</Tile>
 		<Tile number="56" quantity="1" >
-			<Upgrade toNumber="87" rotations="0"  >
+			<Upgrade toNumber="87" rotations="3"  >
 				<RevenueCenter from="6" to="50" />
 				<RevenueCenter from="14" to="50" />
 			</Upgrade>
@@ -86,6 +86,9 @@
 				<RevenueCenter from="50" to="50" />
 			</Upgrade>
 			<Upgrade toNumber="15" rotations="2,5">
+				<RevenueCenter from="50" to="50" />
+			</Upgrade>
+			<Upgrade toNumber="619" rotations="2,5">
 				<RevenueCenter from="50" to="50" />
 			</Upgrade>
 		</Tile>
@@ -103,11 +106,35 @@
 				<RevenueCenter from="50" to="50" />
 			</Upgrade>
 		</Tile>
-		<Tile number="69" quantity="1" />
-		<Tile number="630" quantity="1" />
-		<Tile number="631" quantity="1" />
-		<Tile number="632" quantity="1" />
-		<Tile number="633" quantity="1" />
+		<Tile number="69" quantity="1" >
+			<Upgrade toNumber="204" rotations="0">
+				<RevenueCenter from="50" to="50" />
+			</Upgrade>
+		</Tile>
+		<Tile number="630" quantity="1" >
+			<Upgrade toNumber="204" rotations="0">
+				<RevenueCenter from="12" to="50" />
+				<RevenueCenter from="20" to="50" />
+			</Upgrade>
+		</Tile>
+		<Tile number="631" quantity="1" >
+			<Upgrade toNumber="204" rotations="4">
+				<RevenueCenter from="12" to="50" />
+				<RevenueCenter from="20" to="50" />
+			</Upgrade>
+		</Tile>
+		<Tile number="632" quantity="1" >
+			<Upgrade toNumber="87" rotations="3"  >
+				<RevenueCenter from="6" to="50" />
+				<RevenueCenter from="14" to="50" />
+			</Upgrade>
+		</Tile>
+		<Tile number="633" quantity="1" >
+			<Upgrade toNumber="88" rotations="1,4" >
+				<RevenueCenter from="26" to="50" />
+				<RevenueCenter from="29" to="50" />
+			</Upgrade>
+		</Tile>
 	</TileSet>
 	<TileSet color="Green">
 		<Tile number="14" quantity="3">
