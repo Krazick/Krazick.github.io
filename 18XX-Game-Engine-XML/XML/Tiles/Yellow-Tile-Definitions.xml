@@ -86,7 +86,7 @@
 		<Track enter="2" exit="25" gauge="OVERPASS" />
 		<Track enter="2" exit="25" gauge="NORMAL" />
 		<RevenueCenter id="-1" location="25" name="" type="Small Town">
-			<Revenue location="14" phase="0" value="10" />
+			<Revenue location="50" phase="0" value="10" />
 		</RevenueCenter>
 		<RevenueCenter id="-1" location="33" name="" type="Small Town">
 			<Revenue location="-1" phase="0" value="10" />
