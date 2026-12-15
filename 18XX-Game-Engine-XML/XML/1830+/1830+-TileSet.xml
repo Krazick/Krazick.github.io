@@ -333,9 +333,10 @@
 		<Tile number="67" quantity="1" />
 		<Tile number="68" quantity="1" />
 		<Tile number="70" quantity="1" />
+		<Tile number="882" quantity="1" />
+		<Tile number="883" quantity="1" />
 		<Tile number="884" quantity="1" />
 		<Tile number="997" quantity="1" />
-		<Tile number="882" quantity="1" />
 	</TileSet>
 	<TileSet color="Other">
 		<Tile number="9801" quantity="1" />

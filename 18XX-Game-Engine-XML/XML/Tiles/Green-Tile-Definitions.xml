@@ -629,7 +629,7 @@
 			<Revenue location="50" phase="0" value="40" />
 		</RevenueCenter>
 	</Tile>
-	<Tile number="810" type="Green">
+	<Tile number="810" mayfairID="to1" type="Green">
 		<TileName name="TO" />
 		<Track enter="1" exit="14" gauge="NORMAL" />
 		<Track enter="2" exit="14" gauge="NORMAL" />
