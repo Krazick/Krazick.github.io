@@ -252,6 +252,15 @@
 	</Tile>
 	
 	<!--  Last if Red-Off Board -->
+
+	<Tile number="9933" type="Grey" fixed="true">
+		<Track enter="0" exit="5" gauge="NORMAL" />
+		<Track enter="1" exit="5" gauge="NORMAL" />
+	</Tile>	
+	<Tile number="9934" type="Grey" fixed="true">
+		<Track enter="0" exit="2" gauge="NORMAL" />
+		<Track enter="1" exit="2" gauge="NORMAL" />
+	</Tile>
 	<Tile number="9935" mayfairID="30r" type="Yellow" fixed="false">
 		<TileName location="16" name="TO" />
 		<Track enter="5" exit="12" gauge="NORMAL" />
@@ -263,7 +272,6 @@
 			<Revenue location="-1" phase="1" value="30" />
 		</RevenueCenter>
 	</Tile>
-	
 	<Tile number="9936" type="Grey" fixed="true">
 		<Track enter="0" exit="13" gauge="NORMAL" />
 		<Track enter="1" exit="13" gauge="NORMAL" />

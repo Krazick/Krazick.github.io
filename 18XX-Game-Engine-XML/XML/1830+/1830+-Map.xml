@@ -396,7 +396,7 @@
 		</MapCell>
 		<MapCell>
 			<Terrain category="base" type="Clear" />
-			<Tile number="9943" orientation="2" starting="TRUE" />
+			<Tile number="9933" orientation="0" starting="TRUE" />
 		</MapCell>
 		<MapCell>
 			<Terrain category="base" type="Clear" />
