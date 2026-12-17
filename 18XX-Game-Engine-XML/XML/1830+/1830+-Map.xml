@@ -490,7 +490,7 @@
 		</MapCell>
 		<MapCell>
 			<Terrain category="base" type="Clear" />
-			<Tile number="9943" orientation="0" starting="TRUE" />
+			<Tile number="9934" orientation="0" starting="TRUE" />
 		</MapCell>
 	</Row>
 	<Row index="10" startCol="0">
@@ -618,7 +618,7 @@
 		<MapCell>
 			<Terrain category="base" type="Clear" />
 			<Tile number="9939" orientation="0" starting="TRUE" />
-			<RevenueCenter id="14" location="17" name="" number="1"
+			<RevenueCenter id="14" location="50" name="" number="1"
 				type="Double City" />
 		</MapCell>
 		<MapCell>
