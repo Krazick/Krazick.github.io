@@ -252,6 +252,16 @@
 	</Tile>
 	
 	<!--  Last if Red-Off Board -->
+	<Tile number="9935" mayfairID="30r" type="Yellow" fixed="true">
+		<Track enter="0" exit="6" gauge="NORMAL" />
+		<Track enter="3" exit="8" gauge="NORMAL" />
+		<RevenueCenter id="-1" location="6" name="Toronto" type="Single City">
+			<Revenue location="50" phase="1" value="30" />
+		</RevenueCenter>
+		<RevenueCenter id="-1" location="8" name="Hamilton" type="Single City">
+			<Revenue location="-1" phase="1" value="30" />
+		</RevenueCenter>
+	</Tile>
 	
 	<Tile number="9936" type="Grey" fixed="true">
 		<Track enter="0" exit="13" gauge="NORMAL" />

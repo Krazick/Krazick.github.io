@@ -709,6 +709,12 @@
 				<VariantEffect action="Add Yellow Tile 633" class="ge18xx.game.variants.AddTilesVEffect" 
 					id="604" name="Double Town 633" tileNumber="633" tileType="Yellow" quantity="1"/>
 			</Variant>
+			<Variant class="ge18xx.game.variants.VariantChooseAny" id="700"
+				title="Apply Map Tiles for Scenarios">
+				<VariantEffect action="Add Yellow Tile 30r (Toronto)" class="ge18xx.game.variants.AddMapTilesVEffect" 
+					id="701" name="Double City 30r" tileNumber="9935" tileType="Yellow" quantity="1" 
+					mapCellID="D10" rotation="0" />
+			</Variant>
 		</Variants>
 		<PlayerInfo>
 			<Player numPlayers="2" startingCash="1200" certificateLimit="28" />
