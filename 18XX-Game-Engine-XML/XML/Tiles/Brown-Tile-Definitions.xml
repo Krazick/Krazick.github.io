@@ -8,7 +8,7 @@
 		<Track enter="4" exit="6" gauge="NORMAL" />
 		<RevenueCenter id="-1" location="6" name="" number="1"
 			type="Single City">
-			<Revenue location="15" phase="0" value="50" />
+			<Revenue location="17" phase="0" value="50" />
 		</RevenueCenter>
 		<RevenueCenter id="-1" location="9" name="" number="1"
 			type="Single City">
@@ -21,9 +21,9 @@
 		<Track enter="4" exit="6" gauge="NORMAL" />
 		<Track enter="1" exit="9" gauge="NORMAL" />
 		<Track enter="3" exit="9" gauge="NORMAL" />
-		<RevenueCenter id="-1" location="17" name="" number="1"
+		<RevenueCenter id="-1" location="9" name="" number="1"
 			type="Single City">
-			<Revenue location="15" phase="0" value="50" />
+			<Revenue location="16" phase="0" value="50" />
 		</RevenueCenter>
 		<RevenueCenter id="-1" location="6" name="" number="1"
 			type="Single City">
