@@ -244,15 +244,50 @@
 		<Track enter="1" exit="91" gauge="NORMAL" />
 		<Track enter="2" exit="92" gauge="NORMAL" />
 		<Track enter="3" exit="93" gauge="NORMAL" />
-		<RevenueCenter id="-1" location="99" name="" number="0"
-			type="Dead-End Only City">
+		<RevenueCenter id="-1" location="99" name="" number="0" type="Dead-End Only City">
 			<Revenue location="50" phase="1" value="30" layout="split" />
 			<Revenue location="50" phase="3" value="40" layout="split" />
 		</RevenueCenter>
 	</Tile>
 	
 	<!--  Last if Red-Off Board -->
-
+	<Tile number="9929" type="Red Off Board" fixed="true">
+		<Track enter="0" exit="50" gauge="NORMAL" />
+		<Track enter="1" exit="50" gauge="NORMAL" />
+		<Track enter="2" exit="50" gauge="NORMAL" />
+		<Track enter="3" exit="50" gauge="NORMAL" />
+		<RevenueCenter id="-1" location="50" name="" number="0" type="Warehouse">
+			<Revenue location="17" phase="1" value="30" layout="split" />
+			<Revenue location="17" phase="3" value="40" layout="split" />
+		</RevenueCenter>
+	</Tile>	
+	<Tile number="9930" type="Red Off Board" fixed="true">
+		<Track enter="0" exit="50" gauge="NORMAL" />
+		<Track enter="1" exit="50" gauge="NORMAL" />
+		<Track enter="2" exit="50" gauge="NORMAL" />
+		<RevenueCenter id="-1" location="50" name="" number="0" type="Warehouse">
+			<Revenue location="17" phase="1" value="30" layout="split" />
+			<Revenue location="17" phase="3" value="60" layout="split" />
+		</RevenueCenter>
+	</Tile>	
+	<Tile number="9931" type="Red Off Board" fixed="true">
+		<Track enter="0" exit="50" gauge="NORMAL" />
+		<Track enter="1" exit="50" gauge="NORMAL" />
+		<Track enter="2" exit="50" gauge="NORMAL" />
+		<RevenueCenter id="-1" location="50" name="" number="0" type="Warehouse">
+			<Revenue location="17" phase="1" value="40" layout="split" />
+			<Revenue location="17" phase="3" value="70" layout="split" />
+		</RevenueCenter>
+	</Tile>	
+	<Tile number="9932" type="Red Off Board" fixed="true">
+		<Track enter="0" exit="50" gauge="NORMAL" />
+		<Track enter="1" exit="50" gauge="NORMAL" />
+		<Track enter="2" exit="50" gauge="NORMAL" />
+		<RevenueCenter id="-1" location="50" name="" number="0" type="Warehouse">
+			<Revenue location="17" phase="1" value="30" layout="split" />
+			<Revenue location="17" phase="3" value="50" layout="split" />
+		</RevenueCenter>
+	</Tile>	
 	<Tile number="9933" type="Grey" fixed="true">
 		<Track enter="0" exit="2" gauge="NORMAL" />
 		<Track enter="1" exit="2" gauge="NORMAL" />
