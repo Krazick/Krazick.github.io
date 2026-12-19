@@ -1,53 +1,84 @@
 <TileDefinitions color="Brown">
-	<Tile number="39" type="Brown">
+	<Tile number="35" mayfairID="oo14" type="Brown">
+		<TileName location="14" name="OO" />
+		<Track enter="5" exit="9" gauge="NORMAL" />
+		<Track enter="3" exit="9" gauge="NORMAL" />
+		<Track enter="0" exit="4" gauge="OVERPASS" />
+		<Track enter="0" exit="6" gauge="NORMAL" />
+		<Track enter="4" exit="6" gauge="NORMAL" />
+		<RevenueCenter id="-1" location="6" name="" number="1"
+			type="Single City">
+			<Revenue location="15" phase="0" value="50" />
+		</RevenueCenter>
+		<RevenueCenter id="-1" location="9" name="" number="1"
+			type="Single City">
+			<Revenue location="-1" phase="0" value="50" />
+		</RevenueCenter>
+	</Tile>
+	<Tile number="36" mayfairID="oo13" type="Brown"> 
+		<TileName location="14" name="OO" />
+		<Track enter="0" exit="6" gauge="NORMAL" />
+		<Track enter="4" exit="6" gauge="NORMAL" />
+		<Track enter="1" exit="9" gauge="NORMAL" />
+		<Track enter="3" exit="9" gauge="NORMAL" />
+		<RevenueCenter id="-1" location="17" name="" number="1"
+			type="Single City">
+			<Revenue location="15" phase="0" value="50" />
+		</RevenueCenter>
+		<RevenueCenter id="-1" location="6" name="" number="1"
+			type="Single City">
+			<Revenue location="-1" phase="0" value="50" />
+		</RevenueCenter>
+	</Tile>
+	<Tile number="39" mayfairID="C4" type="Brown">
 		<Track enter="3" exit="4" gauge="NORMAL" />
 		<Track enter="3" exit="5" gauge="NORMAL" />
 		<Track enter="4" exit="5" gauge="NORMAL" />
 	</Tile>
-	<Tile number="40" type="Brown">
+	<Tile number="40" mayfairID="C3" type="Brown">
 		<Track enter="1" exit="3" gauge="NORMAL" />
 		<Track enter="1" exit="5" gauge="NORMAL" />
 		<Track enter="3" exit="5" gauge="NORMAL" />
 	</Tile>
-	<Tile number="41" type="Brown">
+	<Tile number="41" mayfairID="C1" type="Brown">
 		<Track enter="0" exit="3" gauge="NORMAL" />
 		<Track enter="0" exit="1" gauge="NORMAL" />
 		<Track enter="1" exit="3" gauge="NORMAL" />
 	</Tile>
-	<Tile number="42" type="Brown">
+	<Tile number="42" mayfairID="C2" type="Brown">
 		<Track enter="0" exit="3" gauge="NORMAL" />
 		<Track enter="0" exit="5" gauge="NORMAL" />
 		<Track enter="3" exit="5" gauge="NORMAL" />
 	</Tile>
-	<Tile number="43" type="Brown">
+	<Tile number="43" mayfairID="C9" type="Brown">
 		<Track enter="3" exit="5" gauge="NORMAL" />
 		<Track enter="0" exit="4" gauge="OVERPASS" />
 		<Track enter="0" exit="3" gauge="NORMAL" />
 		<Track enter="0" exit="4" gauge="NORMAL" />
 		<Track enter="4" exit="5" gauge="NORMAL" />
 	</Tile>
-	<Tile number="44" type="Brown">
+	<Tile number="44" mayfairID="C6" type="Brown">
 		<Track enter="0" exit="3" gauge="NORMAL" />
 		<Track enter="1" exit="4" gauge="OVERPASS" />
 		<Track enter="0" exit="1" gauge="NORMAL" />
 		<Track enter="1" exit="4" gauge="NORMAL" />
 		<Track enter="3" exit="4" gauge="NORMAL" />
 	</Tile>
-	<Tile number="45" type="Brown">
+	<Tile number="45" mayfairID="C7" type="Brown">
 		<Track enter="1" exit="5" gauge="NORMAL" />
 		<Track enter="0" exit="3" gauge="OVERPASS" />
 		<Track enter="0" exit="3" gauge="NORMAL" />
 		<Track enter="0" exit="5" gauge="NORMAL" />
 		<Track enter="1" exit="3" gauge="NORMAL" />
 	</Tile>
-	<Tile number="46" type="Brown">
+	<Tile number="46" mayfairID="C8" type="Brown">
 		<Track enter="1" exit="5" gauge="NORMAL" />
 		<Track enter="0" exit="3" gauge="OVERPASS" />
 		<Track enter="0" exit="3" gauge="NORMAL" />
 		<Track enter="0" exit="1" gauge="NORMAL" />
 		<Track enter="3" exit="5" gauge="NORMAL" />
 	</Tile>
-	<Tile number="47" type="Brown">
+	<Tile number="47" mayfairID="C5" type="Brown">
 		<Track enter="2" exit="5" gauge="NORMAL" />
 		<Track enter="0" exit="3" gauge="OVERPASS" />
 		<Track enter="0" exit="2" gauge="NORMAL" />
@@ -77,7 +108,7 @@
 			<Revenue location="-1" phase="0" value="80" />
 		</RevenueCenter>
 	</Tile>
-	<Tile number="63" type="Brown">
+	<Tile number="63" mayfairID="C15" type="Brown">
 		<Track enter="0" exit="50" gauge="NORMAL" />
 		<Track enter="1" exit="50" gauge="NORMAL" />
 		<Track enter="2" exit="50" gauge="NORMAL" />
@@ -166,7 +197,7 @@
 			<Revenue location="-1" phase="0" value="50" />
 		</RevenueCenter>
 	</Tile>
-	<Tile number="70" type="Brown">
+	<Tile number="70" mayfairID="C10" type="Brown">
 		<Track enter="3" exit="5" gauge="NORMAL" />
 		<Track enter="0" exit="4" gauge="OVERPASS" />
 		<Track enter="0" exit="4" gauge="NORMAL" />
@@ -308,7 +339,7 @@
 			<Revenue location="16" phase="0" value="60" />
 		</RevenueCenter>
 	</Tile>
-	<Tile number="145" type="Brown">
+	<Tile number="145" mayfairID="C11" type="Brown">
 		<Track enter="0" exit="50" gauge="NORMAL" />
 		<Track enter="1" exit="50" gauge="NORMAL" />
 		<Track enter="3" exit="50" gauge="NORMAL" />
@@ -317,7 +348,7 @@
 			<Revenue location="13" phase="0" value="20" />
 		</RevenueCenter>
 	</Tile>
-	<Tile number="146" type="Brown">
+	<Tile number="146" mayfairID="C13" type="Brown">
 		<Track enter="0" exit="50" gauge="NORMAL" />
 		<Track enter="1" exit="50" gauge="NORMAL" />
 		<Track enter="2" exit="50" gauge="NORMAL" />
@@ -326,7 +357,7 @@
 			<Revenue location="13" phase="0" value="20" />
 		</RevenueCenter>
 	</Tile>
-	<Tile number="147" type="Brown">
+	<Tile number="147" mayfairID="C12" type="Brown">
 		<Track enter="0" exit="50" gauge="NORMAL" />
 		<Track enter="1" exit="50" gauge="NORMAL" />
 		<Track enter="3" exit="50" gauge="NORMAL" />

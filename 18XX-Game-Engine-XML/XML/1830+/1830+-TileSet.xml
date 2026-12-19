@@ -315,6 +315,8 @@
 		</Tile>
 	</TileSet>
 	<TileSet color="Brown">
+		<Tile number="35" quantity="1" />
+		<Tile number="36" quantity="1" />
 		<Tile number="39" quantity="1" />
 		<Tile number="40" quantity="1" />
 		<Tile number="41" quantity="2" />
