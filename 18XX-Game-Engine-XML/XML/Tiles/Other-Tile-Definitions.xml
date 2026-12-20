@@ -232,8 +232,7 @@
 	</Tile>
 	<Tile number="9832" type="Red Off Board" fixed="true">
 		<Track enter="0" exit="90" gauge="NORMAL" />
-		<RevenueCenter id="-1" location="99" name="" number="0"
-			type="Dead-End Only City">
+		<RevenueCenter id="-1" location="99" name="" number="0" type="Dead-End Only City">
 			<Revenue location="50" phase="1" value="20" layout="horizontal" />
 			<Revenue location="50" phase="2" value="20" layout="horizontal" />
 			<Revenue location="50" phase="3" value="40" layout="horizontal" />
@@ -244,7 +243,7 @@
 		<Track enter="1" exit="91" gauge="NORMAL" />
 		<Track enter="2" exit="92" gauge="NORMAL" />
 		<Track enter="3" exit="93" gauge="NORMAL" />
-		<RevenueCenter id="-1" location="99" name="" number="0" type="Dead-End Only City">
+		<RevenueCenter id="-1" location="99" name="" number="0" type="Town">
 			<Revenue location="50" phase="1" value="30" layout="split" />
 			<Revenue location="50" phase="3" value="40" layout="split" />
 		</RevenueCenter>
