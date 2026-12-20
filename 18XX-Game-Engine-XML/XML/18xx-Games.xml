@@ -716,16 +716,16 @@
 					id="701" name="Double City 30r" tileNumber="9935" tileType="Yellow" quantity="1" 
 					mapCellID="D10" rotation="0" />
 				<VariantEffect action="Add Warehouse Tile 30b" class="ge18xx.game.variants.AddMapTilesVEffect" 
-					id="701" name="Warehouse 30b" tileNumber="9929" tileType="Red Off Board" quantity="1" 
+					id="702" name="Warehouse 30b" tileNumber="9929" tileType="Red Off Board" quantity="1" 
 					mapCellID="M13" rotation="0" />
 				<VariantEffect action="Add Warehouse Tile 30c" class="ge18xx.game.variants.AddMapTilesVEffect" 
-					id="701" name="Warehouse 30c" tileNumber="9930" tileType="Red Off Board" quantity="1" 
+					id="703" name="Warehouse 30c" tileNumber="9930" tileType="Red Off Board" quantity="1" 
 					mapCellID="L2" rotation="0" />
 				<VariantEffect action="Add Warehouse Tile 30d" class="ge18xx.game.variants.AddMapTilesVEffect" 
-					id="701" name="Warehouse 30d" tileNumber="9931" tileType="Red Off Board" quantity="1" 
+					id="704" name="Warehouse 30d" tileNumber="9931" tileType="Red Off Board" quantity="1" 
 					mapCellID="F2" rotation="0" />
 				<VariantEffect action="Add Warehouse Tile 30e" class="ge18xx.game.variants.AddMapTilesVEffect" 
-					id="701" name="Warehouse 30e" tileNumber="9932" tileType="Red Off Board" quantity="1" 
+					id="705" name="Warehouse 30e" tileNumber="9932" tileType="Red Off Board" quantity="1" 
 					mapCellID="A11" rotation="0" />
 			</Variant>
 		</Variants>
