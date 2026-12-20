@@ -23,7 +23,7 @@
 		<Track enter="3" exit="9" gauge="NORMAL" />
 		<RevenueCenter id="-1" location="9" name="" number="1"
 			type="Single City">
-			<Revenue location="16" phase="0" value="50" />
+			<Revenue location="6" phase="0" value="50" />
 		</RevenueCenter>
 		<RevenueCenter id="-1" location="6" name="" number="1"
 			type="Single City">
@@ -115,8 +115,7 @@
 		<Track enter="3" exit="50" gauge="NORMAL" />
 		<Track enter="4" exit="50" gauge="NORMAL" />
 		<Track enter="5" exit="50" gauge="NORMAL" />
-		<RevenueCenter id="-1" location="50" name="" number="2"
-			type="Double City">
+		<RevenueCenter id="-1" location="50" name="" number="2" type="Double City">
 			<Revenue location="14" phase="0" value="40" />
 		</RevenueCenter>
 	</Tile>
@@ -126,12 +125,10 @@
 		<Track enter="1" exit="13" gauge="NORMAL" />
 		<Track enter="3" exit="35" gauge="NORMAL" />
 		<Track enter="5" exit="35" gauge="NORMAL" />
-		<RevenueCenter id="-1" location="13" name="" number="1"
-			type="Single City">
-			<Revenue location="44" phase="0" value="50" />
+		<RevenueCenter id="-1" location="13" name="" number="1" type="Single City">
+			<Revenue location="50" phase="0" value="50" />
 		</RevenueCenter>
-		<RevenueCenter id="-1" location="35" name="" number="1"
-			type="Single City">
+		<RevenueCenter id="-1" location="35" name="" number="1" type="Single City">
 			<Revenue location="-1" phase="0" value="50" />
 		</RevenueCenter>
 	</Tile>
