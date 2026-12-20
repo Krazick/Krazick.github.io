@@ -340,6 +340,10 @@
 		<Tile number="884" quantity="1" />
 		<Tile number="997" quantity="1" />
 	</TileSet>
+	<TileSet color="Grey">
+		<Tile number="513" quantity="1" />
+		<Tile number="167" quantity="1" />
+	</TileSet>
 	<TileSet color="Other">
 		<Tile number="9801" quantity="1" />
 		<Tile number="9802" quantity="1" />
