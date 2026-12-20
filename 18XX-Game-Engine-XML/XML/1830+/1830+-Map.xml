@@ -34,8 +34,7 @@
 		<MapCell>
 			<Terrain category="base" type="Off Board Red" />
 			<Tile number="9833" orientation="0" starting="TRUE" />
-			<RevenueCenter id="1" location="50" name="Deep South" number="1"
-				type="Dead-End Only City" />
+			<RevenueCenter id="1" location="50" name="Deep South" number="1" type="Dead-End Only City" />
 		</MapCell>
 		<MapCell>
 			<Terrain category="base" type="Clear" />
